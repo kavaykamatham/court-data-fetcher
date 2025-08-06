@@ -1,0 +1,30 @@
+<!-- templates/results.html (FINAL - This version displays the data) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Case Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Case Details (Demo Data)</h1>
+        <p><a href="/">Perform another search</a></p>
+
+        <div class="results-card">
+            <h3>Case Information</h3>
+            <!-- This code now correctly uses the 'data' dictionary -->
+            <p><strong>Parties:</strong> {{ data.parties }}</p>
+            <p><strong>Filing Date:</strong> {{ data.filing_date }}</p>
+            <p><strong>Next Hearing Date:</strong> {{ data.next_hearing_date }}</p>
+        </div>
+
+        <div class="results-card">
+            <h3>Latest Order/Judgment</h3>
+            <a href="{{ data.order_link }}" class="button" target="_blank" download>
+                Download Latest Order (PDF)
+            </a>
+        </div>
+    </div>
+</body>
+</html>

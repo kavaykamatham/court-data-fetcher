@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Court Data Fetcher</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<div class="container">
+    <h1>Court Case Search (Demo)</h1>
+    <p class="note"><strong>Note:</strong> The target court websites (eCourts, DHC, NCDRC) use advanced anti-bot protection and undergo frequent architectural changes. This was confirmed after extensive testing with multiple scraping techniques. This demo uses mock data to showcase the application's full functionality.</p>
+    <form action="/search" method="post">
+        <label for="case_type">Case Type:</label>
+        <select name="case_type" id="case_type" required><option value="CS">Civil Suit</option><option value="CR">Criminal Cases</option></select>
+        <label for="case_number">Case Number:</label>
+        <input type="text" id="case_number" name="case_number" value="123" required>
+        <label for="case_year">Filing Year:</label>
+        <input type="text" id="case_year" name="case_year" value="2024" required>
+        <div class="captcha-box">
+            <label>CAPTCHA (Disabled for Demo)</label>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAAyCAYAAAAZ6/owAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAfGSURBVHhe7Z1tctswDIY5vP+VzjpBvEG8geR5A/EG8QZxB+EGyQbxBuEGyQbxBuEG8QZpLwlpZCHJ8jw+x/F+JCzJ1j8+HklW6wAANB2pCQAAaBqSEgAA0DQkJQAAoGkISgAAQNMQlAAAQFP7tJt/fvx0+vr68vj4ePj7+1O2GgCApqeR+I/FYvT7/en3+9PtdjP/AACaCqPTj7e3t9TtdqfRaExb7QAAmnzJjWMAAEBTEAIAAEDTEJQAAICmISgBQIq9vb3p9/vX1iYAAGgqGgn/dDqd6fV6UzYDAKBpyEwAAEDTEJQAAICmISgBAACaBqAEAAC0De0i/sPDw7S9valcLlfYAgAAmiC9RLy+vl7aCwAAaLqSEgAA0DQEJQAAoGkISgAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAAQNMQlAAA.png" alt="Placeholder">
+        </div>
+        <button type="submit">Search</button>
+    </form>
+</div>
+</body></html>
